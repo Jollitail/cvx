@@ -1,0 +1,3 @@
+"""Tesseract - Civic transparency platform."""
+
+__version__ = "0.1.0"
